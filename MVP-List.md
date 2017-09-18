@@ -27,7 +27,8 @@
 - users can un-share boards  
 - users can set and edit permissions (read-only or read-write)  
 
-7. Comments and Due Dates
+7. Comments and Due Dates  
+- users can add/edit/remove comments from cards  
 - users can add/edit/remove due dates from cards  
 
 Bonus: Board Settings  
