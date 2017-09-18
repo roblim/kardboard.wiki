@@ -71,17 +71,17 @@
         card_id: 34,
         author_id: 234
       }
-    },
-    session: {
-      currentUser: {
-        id: 1,
-        name: "Yayoi Kusama",
-        email: "y.kusama@art.jp"
-      }
-    },
-    errors: {
-      login: ["Invalid username or password"]
     }
+  }
+  session: {
+    currentUser: {
+      id: 1,
+      name: "Yayoi Kusama",
+      email: "y.kusama@art.jp"
+    }
+  },
+  errors: {
+    login: ["Invalid username or password"]
   }
 }
 ```
