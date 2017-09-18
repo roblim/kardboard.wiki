@@ -1,1 +1,5 @@
-Component hierarchy 
+# React Component Hierarchy
+
+## Functional Component Hierarchy
+
+## NavBar
