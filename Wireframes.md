@@ -1,1 +1,1 @@
-![ScreenShot](https://github.com/roblim/cardboard/blob/master/wireframes/Boards%20Index.png)
+[[https://github.com/roblim/cardboard/blob/master/wireframes/Boards%20Index.png]]
