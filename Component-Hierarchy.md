@@ -10,7 +10,21 @@
 
 ## NavBar
 - NavBar
-  - Components;
+  - Components:
     - SessionButtonsContainer + SessionButtons
       - State: session
+    - BoardSearchContainer + BoardSearch
+      - State: boards
 
+## MainPage Children
+
+***
+
+## Boards
+- BoardIndexContainer + Board Index
+  - Route: /boards
+  - Components:
+
+      - State: boards
+
+##
