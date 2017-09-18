@@ -36,8 +36,8 @@
 - DELETE /api/board_shares/:id - unshare board
 
 ## Frontend Routes
-- /login
-- /signup
-- /boards - boards index
-- /boards/:boardId - board show
-- /cards/:cardId - card detail show
+- /#/login
+- /#/signup
+- /#/boards - boards index
+- /#/boards/:boardId - board show
+- /#/cards/:cardId - card detail show
