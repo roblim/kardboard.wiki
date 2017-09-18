@@ -15,5 +15,5 @@
 6. Sharing Boards
 7. Comments and Due Dates
 
-Bonus: Board Settings..
-Bonus: Hotkeys..
+Bonus: Board Settings  
+Bonus: Hotkeys  
