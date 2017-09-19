@@ -10,7 +10,7 @@
 - DELETE /api/session - log out
 
 ### boards
-- GET /api/users/:userId/boards - returns boards for board index
+- GET /api/boards - returns boards for board index
 - GET /api/boards/:id - returns board 
 - POST /api/boards - create board
 - PATCH /api/boards/:id - rename board
