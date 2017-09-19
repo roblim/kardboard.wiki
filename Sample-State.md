@@ -81,7 +81,8 @@
     }
   },
   errors: {
-    login: ["Invalid username or password"]
+    session: ["Invalid username or password"],
+    signup: ["Password must be at least 6 characters"]
   }
 }
 ```
